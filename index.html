@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-cyan-900">
+    
+<div class="bg- bg-cyan-700  shadow-md  shadow-cyan-500 w-10/12 mx-auto m-10 rounded-2xl ">
+
+    <h1 class="text-4xl text-center text-white  pt-10">crud system</h1>
+
+    
+    <form class="p-10">
+     
+        <div class="productName">
+            <label class="text-white p-2 font-semibold" for="">productName:</label>
+            <input value="" id="productName" type="text" class="bg-white border-2 border-cyan-800 w-full rounded my-2 focus-visible:outline-cyan-700
+            ">
+        </div>
+        <div class="productPrice">
+            <label class="text-white p-2 font-semibopris" for="">productPrice:</label>
+            <input id="productPrice" value="" type="text" class="bg-white border-2 border-cyan-800 w-full rounded my-2 focus-visible:outline-cyan-700
+            ">
+        </div>
+        <div class="productCategyroy">
+            <label class="text-white p-2 font-semibold" for="">productCategyroy:</label>
+            <input id="productCategyroy" value="" list="catlist"  type="text" class="bg-white border-2 border-cyan-800 w-full rounded my-2 focus-visible:outline-cyan-700">
+            <datalist id="catlist">
+                <option value="phones">
+                <option value="laptop">
+                <option value="tv">
+                <option value="hed phones">
+            </datalist>
+        </div>
+        <div class="productImg">
+            <label  class="text-white p-2 font-semibold" for="">productImg:</label>
+            <input accept="image/*" id="productImg" value=""  type="file" class="bg-white border-2 border-cyan-800 w-full rounded my-2 focus-visible:outline-cyan-700
+            ">
+        </div>
+        <div class="productdes">
+            <label class= " text-white p-2 font-semibold" for="">productdes:</label>
+            <textarea id="productdes" value="" type="text" class="bg-white border-2 border-cyan-800 w-full rounded my-2 focus-visible:outline-cyan-700
+            "></textarea>
+        </div>
+        <button id="addBtn" type="button" onclick="addproduct();" class="bg-cyan-800 p-2 rounded-md text-white  m-auto block">add product</button>
+        
+        <button id="UpdateBtn" type="button" onclick="UpdateData();" class="bg-green-600 p-2 rounded-md text-white  m-auto hidden">update</button>
+        
+
+    </form>
+    
+</div>
+
+
+
+
+
+
+
+
+
+<input id="SearchInput" type="text" class="bg-white border-2 border-cyan-800 w-2/5 rounded mb-10 focus-visible:outline-cyan-700 mx-auto block"
+placeholder="Search Product by Name" oninput="SearchProductByName();">
+
+
+
+
+
+
+
+
+
+<table  class="text-white text-center mx-auto w-10/12 mb-10">
+<thead class="border-b-2 border-cyan-600">
+    <th>id</th>
+    <th>name</th>
+    <th>price</th>
+    <th>Categyroy</th>
+    <th>img</th>
+    <th>des</th>
+    <th>action</th>
+</thead>
+<tbody id="tbody" class="border-b-2 border-cyan-600">
+ 
+
+</tbody  >
+</table>
+
+
+<script src="java.js"></script>
+
+</body>
+</html>
